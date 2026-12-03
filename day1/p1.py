@@ -1,6 +1,9 @@
 from collections import Counter
+from pathlib import Path
 
-with open("input.txt", "r") as f:
+file_path = Path(__file__).with_name("input.txt")
+
+with open(file_path, "r") as f:
     puzzle = f.read().splitlines()
 
 counts = Counter(puzzle)
