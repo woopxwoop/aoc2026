@@ -1,5 +1,4 @@
 from collections import Counter
-from enum import Enum
 from pathlib import Path
 
 file_path = Path(__file__).with_name("input.txt")
